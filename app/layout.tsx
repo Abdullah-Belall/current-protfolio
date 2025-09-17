@@ -4,20 +4,16 @@ import monoton from "./utils/fonts/monoton";
 import caprasimo from "./utils/fonts/caprasimo";
 
 export const metadata = {
+  metadataBase: new URL("https://abdullah-belal-portfolio.vercel.app"),
   title: "Abdullah Belal - Full Stack Developer",
-  description: `
-  Full stack Developer (React.js | Node.js) with 2+ years of experience in building scalable web applications, developing
-APIs, and optimizing performance. Proficient in React.js, Node.js, and database management. Skilled in delivering high- quality code and ensuring seamless frontend-backend integration.
-  `,
+  description:
+    "Full stack Developer (React.js | Node.js) with 2+ years of experience in building scalable web applications, developing APIs, and optimizing performance. Proficient in React.js, Node.js, and database management. Skilled in delivering high-quality code and ensuring seamless frontend-backend integration.",
   openGraph: {
     title: "Abdullah Belal - Full Stack Developer",
-    description: `
-  Full stack Developer (React.js | Node.js) with 2+ years of experience in building scalable web applications, developing
-APIs, and optimizing performance. Proficient in React.js, Node.js, and database management. Skilled in delivering high- quality code and ensuring seamless frontend-backend integration.
-  `,
-    //!!!!
+    description:
+      "Full stack Developer (React.js | Node.js) with 2+ years of experience in building scalable web applications, developing APIs, and optimizing performance. Proficient in React.js, Node.js, and database management. Skilled in delivering high-quality code and ensuring seamless frontend-backend integration.",
     url: "https://abdullah-belal-portfolio.vercel.app",
-    siteName: "Nile Guides",
+    siteName: "Abdullah Belal Portfolio",
     images: [
       {
         url: "/logo.ico",
@@ -26,7 +22,7 @@ APIs, and optimizing performance. Proficient in React.js, Node.js, and database 
         alt: "Cover Image",
       },
     ],
-    type: "portfolio",
+    type: "website",
   },
 };
 
