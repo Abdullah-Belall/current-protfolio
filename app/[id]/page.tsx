@@ -329,11 +329,11 @@ This system gives you a comprehensive and accurate view of your maintenance cent
       },
     ],
     images: [
-      "stores/image1.png",
-      "stores/image2.png",
-      "stores/image3.png",
-      "stores/image4.png",
-      "stores/image5.png",
+      "Stores/image1.png",
+      "Stores/image2.png",
+      "Stores/image3.png",
+      "Stores/image4.png",
+      "Stores/image5.png",
     ],
   },
   {

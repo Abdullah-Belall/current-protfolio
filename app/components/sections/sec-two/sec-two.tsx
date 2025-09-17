@@ -3,7 +3,7 @@ import SecTitle from "../../common/sec-title";
 
 export default function SecTwo() {
   return (
-    <section className="relative h-[500px] overflow-hidden bg-black">
+    <section className="relative sm:h-[500px] overflow-hidden bg-black">
       {/* <div className="absolute top-0 left-0 w-full h-full bg-[#8888]">
         <img className="w-full h-full object-stritch" src="/sec-two-bg.png" alt="non-image" />
       </div> */}
@@ -28,7 +28,7 @@ export default function SecTwo() {
           </p>
           <div className="flex flex-col mt-[30px] gap-[10px]">
             <h2 className="font-caprasimo text-[20px]">Skill & Interest</h2>
-            <ul className="flex gap-[20px] ml-[15px]">
+            <ul className="flex gap-[20px] ml-[15px] flex-wrap">
               <li className="flex items-center gap-[10px] font-caprasimo">
                 <GiDandelionFlower className="text-main text-[18px]" />
                 <p>Frontend</p>
