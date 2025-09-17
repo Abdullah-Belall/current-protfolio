@@ -3,13 +3,19 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --font-sans: var(--font-open-sans);
+  --font-caprasimo: var(--font-caprasimo);
+  --font-monoton: var(--font-monoton);
+  --main-color: #90ff03;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-caprasimo: var(--font-caprasimo);
+  --font-monoton: var(--font-monoton);
+  --color-main: var(--main-color);
 }
 
 @media (prefers-color-scheme: dark) {
